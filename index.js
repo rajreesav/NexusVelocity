@@ -1,8 +1,5 @@
-import { registerRootComponent } from 'expo';
-
-import App from './App';
-
-// registerRootComponent calls AppRegistry.registerComponent('main', () => App);
-// It also ensures that whether you load the app in Expo Go or in a native build,
-// the environment is set up appropriately
-registerRootComponent(App);
+/**
+ * App entry point. Expo Router handles routing; it loads app/_layout.tsx
+ * as the root and file-based routes from the app/ folder (e.g. app/(auth)/login.tsx).
+ */
+import 'expo-router/entry';
